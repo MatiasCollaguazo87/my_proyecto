@@ -1,0 +1,51 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4; /* Un fondo gris muy claro para el resto de la página */
+}
+
+/* DISEÑO DE LA BARRA DE NAVEGACIÓN */
+nav {
+    background-color: #000000; /* Fondo negro sólido */
+    padding: 0; /* Quitamos el padding para que el recuadro gris ocupe todo el alto */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li a {
+    /* Letras en un gris muy claro (no blanco puro) */
+    color: #e0e0e0; 
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    display: block;
+    padding: 20px 25px; /* Espaciado para que el recuadro sea grande */
+    transition: 0.3s;
+}
+
+/* EFECTO HOVER: Cuando pasas el mouse por cualquier pestaña */
+nav ul li a:hover {
+    background-color: #333333; /* Un gris oscuro para el fondo */
+    color: #ffffff; /* Aquí sí que brille un poco más el blanco */
+}
+
+/* PESTAÑA ACTIVA: El recuadro gris que indica dónde estás */
+nav ul li a.active {
+    background-color: #4a4a4a; /* Gris medio para resaltar la pestaña actual */
+    color: #ffffff;
+}

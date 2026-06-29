@@ -1,0 +1,369 @@
+/* ============================================================
+   ESTILO GLOBAL MAESTRO (MOSAICO CORPORATIVO LIMPIO)
+   ============================================================ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+}
+
+/* SISTEMA INTERCALADO DE BLOQUES GENERALES */
+.bloque-musgo-original {
+    background-color: #6d8e7f;
+    padding: 85px 20px;
+}
+
+.bloque-musgo-oscuro {
+    background-color: #4b6659;
+    padding: 85px 20px;
+}
+
+/* Títulos de Cabeceras Corporativas */
+.titulo-seccion-bloque {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-seccion-bloque h2 {
+    color: #ffffff;
+    font-size: 2.3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+/* ============================================================
+   TARJETA BLANCA DE DISEÑO UNIFICADO (MOSAICOS LIMPIOS)
+   ============================================================ */
+.tarjeta-blanca {
+    background: #ffffff;
+    border-radius: 4px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.tarjeta-blanca h2 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #000000;
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #000000;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tarjeta-blanca img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background: #fafafa;
+    border: 1px solid #eeeeee;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    padding: 8px;
+}
+
+/* Caja de Contenedor Gris Interna */
+.caja-texto-gris {
+    background-color: #f2f2f2;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 15px 18px;
+    margin-top: auto; /* Empuja la caja al fondo de la tarjeta */
+}
+
+.caja-texto-gris p {
+    font-size: 1.02rem;
+    color: #333333;
+    line-height: 1.6;
+    margin: 0;
+    text-align: left;
+}
+
+/* ============================================================
+   SISTEMAS REJILLAS (GRID) DE LAS SECCIONES DE SOPORTE
+   ============================================================ */
+.mosaico-diagnostico {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.mosaico-materiales, .mosaico-seguridad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ============================================================
+   SECCIÓN 3: INFOGRAFÍA DE PASOS (PRESERVADO SIN MODIFICACIONES)
+   ============================================================ */
+#infografia-mantenimiento {
+    background-color: #6d8e7f;
+    padding: 85px 20px;
+    color: #000;
+}
+
+.info-header {
+    max-width: 1150px;
+    margin: 0 auto 50px;
+    color: white;
+}
+
+.info-header h2 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    line-height: 0.8;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.info-header h2 span {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 300;
+}
+
+.info-header p {
+    font-size: 1.1rem;
+    margin: 10px 0 0 0;
+}
+
+.contenedor-mosaico {
+    display: grid;
+    max-width: 1150px;
+    margin: 0 auto;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    grid-template-areas: 
+        "paso1 paso1 paso2 paso2"
+        "paso1 paso1 paso3 paso3"
+        "paso4 paso4 paso3 paso3"
+        "paso4 paso4 paso5 paso6"
+        "paso7 paso7 paso7 paso7";
+}
+
+.b1 { grid-area: paso1; }
+.b2 { grid-area: paso2; }
+.b3 { grid-area: paso3; }
+.b4 { grid-area: paso4; }
+.b5 { grid-area: paso5; }
+.b6 { grid-area: paso6; }
+.b7 { grid-area: paso7; }
+
+.bloque {
+    background: white;
+    padding: 25px;
+    border: 1px solid #ccc;
+    box-shadow: 4px 4px 0px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.bloque img {
+    width: 100%;
+    max-height: 250px;
+    margin: 0 auto 15px;
+    display: block;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.imagenes-dobles {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.imagenes-dobles img { width: 50%; max-height: 180px; }
+
+.bloque h3 {
+    font-size: 1.2rem;
+    font-weight: 900;
+    margin: 5px 0 15px;
+    border-bottom: 3px solid #000;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.bloque p, .alerta, .importante {
+    background-color: #f2f2f2;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    text-align: justify;
+    border: 1px solid #e0e0e0;
+}
+
+.marca-final {
+    font-weight: 900;
+    font-size: 2rem;
+    text-align: right;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+/* BOTÓN "VER MÁS" NEGRO ESTILO RETRO MANUAL */
+.boton-ver-mas {
+    background: #000000;
+    color: #ffffff;
+    display: inline-block;
+    padding: 6px 16px;
+    font-weight: bold;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    text-decoration: none;
+    align-self: flex-start;
+    margin-top: auto; /* Hace que se posicione siempre abajo de la tarjeta */
+    border: 1px solid #000000;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: background 0.2s ease;
+}
+
+.boton-ver-mas:hover {
+    background: #333333;
+}
+
+/* ============================================================
+   SISTEMA DE VENTANAS MODALES EMERGENTE CSS PURO (POP-UPS)
+   ============================================================ */
+.contenedor-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.65); /* Fondo opaco, grisáceo oscuro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+/* Se activa cuando la URL apunta al ID del modal (#modal-pasoX) */
+.contenedor-modal:target {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Capa transparente trasera para cerrar dando clic afuera */
+.capa-cierre-modal {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    cursor: default;
+}
+
+/* Ventana Blanca Central Flotante */
+.ventana-modal-blanca {
+    background: #ffffff;
+    width: 90%;
+    max-width: 580px; /* Tamaño intermedio equilibrado */
+    padding: 35px;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.ventana-modal-blanca h2 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #000000;
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #000000;
+    text-transform: uppercase;
+}
+
+/* Galería del Popup: Imagen Izquierda (Proceso) y Derecha (Herramienta) */
+.modal-galeria {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.modal-galeria img {
+    height: 170px;
+    object-fit: contain;
+    background: #fafafa;
+    border: 1px solid #eeeeee;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+.modal-galeria .img-principal {
+    width: 65%; /* Más grande el procedimiento */
+}
+
+.modal-galeria .img-herramienta {
+    width: 35%; /* Más chica la herramienta técnica */
+}
+
+/* Botón de equis (Cerrar) */
+.boton-cerrar-x {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    color: #000000;
+    font-size: 1.5rem;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.boton-cerrar-x:hover {
+    color: #cc0000;
+}
+
+/* ============================================================
+   RESPONSIVIDAD SENSATA
+   ============================================================ */
+@media (max-width: 1000px) {
+    .mosaico-materiales, .mosaico-seguridad {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .mosaico-diagnostico {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+    .contenedor-mosaico {
+        grid-template-columns: 1fr;
+        grid-template-areas: none;
+    }
+}
+
+@media (max-width: 550px) {
+    .mosaico-materiales, .mosaico-seguridad {
+        grid-template-columns: 1fr;
+    }
+    .modal-galeria {
+        flex-direction: column;
+    }
+    .modal-galeria .img-principal, .modal-galeria .img-herramienta {
+        width: 100%;
+    }
+}

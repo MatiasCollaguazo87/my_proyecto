@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mantenimiento - Infografía Técnica</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="mantenimiento.css">
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav>
+        <ul>
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="proyectores.html">Proyectores</a></li>
+            <li><a href="mantenimiento.html" class="active">Mantenimiento</a></li>
+            <li><a href="experiencia.html">Mi Experiencia</a></li>
+        </ul>
+    </nav>
+
+    <!-- 1. SECCIÓN: PROTOCOLO DE DIAGNÓSTICO (VERDE MUSGO OSCURO) -->
+    <section id="diagnostico-avanzado" class="bloque-musgo-oscuro">
+        <header class="titulo-seccion-bloque">
+            <h2>Protocolo de Diagnóstico Inicial</h2>
+        </header>
+        
+        <div class="mosaico-diagnostico">
+            <article class="tarjeta-blanca">
+                <h2>Análisis Visual de Proyección</h2>
+                <img src="error_pixeles.webp" alt="Ejemplo de píxeles muertos o manchas en proyección">
+                <div class="caja-texto-gris">
+                    <p>Identificación de puntos de color (píxeles muertos), falta de nitidez por suciedad en el prisma o sombras amarillentas que indican agotamiento de la lámpara.</p>
+                </div>
+            </article>
+
+            <article class="tarjeta-blanca">
+                <h2>Inspección de Sensores y Alertas</h2>
+                <img src="led_proyector.jpg" alt="Panel de luces LED de estado">
+                <div class="caja-texto-gris">
+                    <p>Interpretación del parpadeo de LEDs (Status, Lamp, Temp) según el manual del fabricante para descartar fallos de placa madre antes de la apertura.</p>
+                </div>
+            </article>
+
+            <article class="tarjeta-blanca">
+                <h2>Auditoría de Flujo Técnico</h2>
+                <img src="sobrecalentamiento.png" alt="Medición de salida de aire">
+                <div class="caja-texto-gris">
+                    <p>Medición de la fuerza del aire de salida. Si el aire es muy caliente y el flujo es débil, existe una obstrucción crítica en los ductos internos.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 2. SECCIÓN: MATERIALES Y EQUIPOS (VERDE MUSGO ORIGINAL) -->
+    <section id="materiales-mantenimiento" class="bloque-musgo-original">
+        <header class="titulo-seccion-bloque">
+            <h2>Equipos y Materiales Requeridos</h2>
+        </header>
+
+        <div class="mosaico-materiales">
+            <div class="tarjeta-blanca material-item">
+                <h2>Sopladora Eléctrica</h2>
+                <img src="sopladora.png" alt="Sopladora">
+                <div class="caja-texto-gris">
+                    <p>Herramienta neumática principal para remover acumulaciones densas de polvo en fuentes de poder y conductos de ventilación sin contacto físico.</p>
+                </div>
+            </div>
+
+            <div class="tarjeta-blanca material-item">
+                <h2>Alcohol Isopropílico (99%)</h2>
+                <img src="alcohol.jpg" alt="Alcohol isopropílico">
+                <div class="caja-texto-gris">
+                    <p>Compuesto químico de alta evaporación diseñado para desengrasar y limpiar la superficie de las tarjetas electrónicas sin dejar residuos de humedad.</p>
+                </div>
+            </div>
+
+            <div class="tarjeta-blanca material-item">
+                <h2>Brocha de Cerdas Suaves</h2>
+                <img src="brocha.png" alt="Brocha">
+                <div class="caja-texto-gris">
+                    <p>Instrumento antiestático de precisión para barrer impurezas sedimentadas en los álabes de los ventiladores y esquinas de la carcasa.</p>
+                </div>
+            </div>
+
+            <div class="tarjeta-blanca material-item">
+                <h2>Juego de Destornilladores</h2>
+                <img src="destornillador.jpg" alt="Destornilladores de precisión">
+                <div class="caja-texto-gris">
+                    <p>Herramientas de acople mecánico necesarios para retirar la tornillería de fijación del chasis externo y los blindajes de la placa principal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECCIÓN: INFOGRAFÍA DE PASOS (VERDE MUSGO ORIGINAL) -->
+    <section id="infografia-mantenimiento">
+        <header class="info-header">
+            <h2>MANTENIMIENTO <span>De Proyectores</span></h2>
+            <p>Mantenimiento preventivo de proyectores institucionales</p>
+        </header>
+
+        <div class="contenedor-mosaico">
+            <!-- PASO 1 -->
+            <div class="bloque b1">
+                <div class="imagenes-dobles">
+                    <img src="desmontaje.png" alt="Desmontaje">
+                </div>
+                <h3>1. DESMONTAJE Y DESCONEXIÓN</h3>
+                <p>Se retira el proyector de su soporte del techo, asegurando la desconexión total de las fuentes de energía y cables de video (VGA/HDMI).</p>
+                <div class="alerta">
+                    <p>Esta acción es fundamental para garantizar la seguridad del técnico y evitar cortocircuitos en la placa principal del equipo antes de realizar cualquier manipulación interna.</p>
+                </div>
+                <a href="#modal-paso1" class="boton-ver-mas">Ver más</a>
+            </div>
+
+            <!-- PASO 2 -->
+            <div class="bloque b2">
+                <img src="extraccion_filtro.png" alt="Extracción del filtro">
+                <h3>2. EXTRACCIÓN DEL FILTRO DE AIRE</h3>
+                <p>Se retira la rejilla y el filtro de aire lateral del equipo.</p>
+                <p>Este es el componente que más polvo acumula; su limpieza es vital para evitar el sobrecalentamiento y asegurar que el flujo de aire hacia el interior del proyector sea constante y limpio.</p>
+                <a href="#modal-paso2" class="boton-ver-mas">Ver más</a>
+            </div>
+
+            <!-- PASO 3 -->
+            <div class="bloque b3">
+                <h3>3. APERTURA DEL CHASIS</h3>
+                <img src="chasis.png" alt="Chasis abierto">
+                <p>Se retiran los tornillos de fijación para abrir la carcasa principal, dejando expuesta la placa lógica y el ventilador interno.</p>
+                <p>Al abrir el equipo, se puede realizar una limpieza profunda con la sopladora para eliminar el polvo acumulado en los circuitos y conductos de ventilación.</p>
+                <a href="#modal-paso3" class="boton-ver-mas">Ver más</a>
+            </div>
+
+            <!-- PASO 4 -->
+            <div class="bloque b4">
+                <h3>4. REVISIÓN DEL MÓDULO DE ILUMINACIÓN</h3>
+                <div class="imagenes-dobles">
+                    <img src="extraccion_lampara.png" alt="Revisión lámpara 1">
+                    <img src="lampara.png" alt="Revisión lámpara 2">
+                </div>
+                <p>Se abre el compartimento de la lámpara para inspeccionar su estado físico y conexiones.</p>
+                <p>Es importante verificar que no existan quemaduras visibles y limpiar el área con una brocha suave a aire comprimido para mantener la luminosidad óptima del equipo.</p>
+                <div class="importante">
+                    <p>Este proceso es crucial para prevenir fallos eléctricos por estática y asegurar el correcto enfriamiento de los componentes electrónicos.</p>
+                </div>
+                <a href="#modal-paso4" class="boton-ver-mas">Ver más</a>
+            </div>
+
+            <!-- PASO 5 -->
+            <div class="bloque b5">
+                <div class="imagenes-dobles">
+                    <img src="sopladora.png" alt="Uso de sopladora">
+                    <img src="brocha.png" alt="Uso de brocha">
+                </div>
+                <h3>5. LIMPIEZA CON SOPLADORA/BROCHA</h3>
+                <p>Se utiliza una sopladora o aire comprimido para remover el polvo acumulado en la placa lógica, ventiladores y rejillas internas, complementando con una brocha de cerdas suaves para las zonas de difícil acceso.</p>
+                <a href="#modal-paso5" class="boton-ver-mas">Ver más</a>
+            </div>
+
+            <!-- PASO 6 -->
+            <div class="bloque b6">
+                <img src="Captura de pantalla 2026-05-08 233824.png" alt="Limpieza exterior">
+                <h3>6. LIMPIEZA EXTERIOR</h3>
+                <p>Tras verificar la limpieza interna, se procede al cierre del chasis y ajuste de todos los tornillos de seguridad.</p>
+                <a href="#modal-paso6" class="boton-ver-mas">Ver más</a>
+            </div>
+
+            <!-- PASO 7 -->
+            <div class="bloque b7">
+                <h3>7. COMPROBACION DE PROYECCION</h3>
+                <p>Una vez que se termine la limpieza se debe realizar una prueba de proyeccion para asegurar el correcto funcionamiento del equipo.</p>
+                <div class="marca-final">EPSON</div>
+                <a href="#modal-paso7" class="boton-ver-mas">Ver más</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SECCIÓN: SEGURIDAD TÉCNICA (VERDE MUSGO OSCURO) -->
+    <section id="seguridad-tecnica" class="bloque-musgo-oscuro">
+        <header class="titulo-seccion-bloque">
+            <h2>Normas de Seguridad y Salud Ocupacional</h2>
+        </header>
+        
+        <div class="mosaico-seguridad">
+            <div class="tarjeta-blanca norma-item">
+                <h2>Protección Eléctrica</h2>
+                <img src="pulsera.webp" alt="Técnico usando pulsera antiestática">
+                <div class="caja-texto-gris">
+                    <p>Uso obligatorio de pulsera antiestática conectada a tierra para evitar daños por descargas electrostáticas (ESD) en los microcomponentes de la placa.</p>
+                </div>
+            </div>
+
+            <div class="tarjeta-blanca norma-item">
+                <h2>Gestión de Químicos</h2>
+                <img src="alcohol.jpg" alt="Frasco de alcohol isopropílico">
+                <div class="caja-texto-gris">
+                    <p>El alcohol isopropílico debe usarse al 99% de pureza para limpiar contactos. Nunca usar agua o limpiadores domésticos en los lentes.</p>
+                </div>
+            </div>
+
+            <div class="tarjeta-blanca norma-item">
+                <h2>Riesgo Térmico</h2>
+                <img src="calor.jpg" alt="Icono de precaución superficie caliente">
+                <div class="caja-texto-gris">
+                    <p>Las lámparas de mercurio trabajan a alta presión y temperatura. Dejar enfriar el equipo por 30-45 minutos antes de cualquier manipulación para evitar explosiones o quemaduras.</p>
+                </div>
+            </div>
+
+            <div class="tarjeta-blanca norma-item">
+                <h2>Equipo de Protección</h2>
+                <img src="gafas.avif" alt="Guantes y gafas de protección">
+                <div class="caja-texto-gris">
+                    <p>Uso de gafas protectoras al aplicar aire comprimido para evitar que partículas de polvo o residuos metálicos entren en los ojos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         SISTEMA DE VENTANAS MODALES (CON PROCEDIMIENTOS NUMERADOS)
+         ============================================================ -->
+    
+    <!-- Modal 1 -->
+    <div id="modal-paso1" class="contenedor-modal">
+        <a href="#infografia-mantenimiento" class="capa-cierre-modal"></a>
+        <div class="ventana-modal-blanca">
+            <a href="#infografia-mantenimiento" class="boton-cerrar-x">✕</a>
+            <h2>1. DESMONTAJE Y DESCONECCION</h2>
+            <div class="modal-galeria">
+                <img src="desmontaje.png" alt="Desmontaje" class="img-principal">
+                <img src="destornillador.jpg" alt="Herramienta" class="img-herramienta">
+            </div>
+            <div class="caja-texto-gris">
+                <p><strong>1.1.</strong> Desconectar el cable de poder AC de la toma regulada y retirar las interfaces de video HDMI/VGA.<br>
+                   <strong>1.2.</strong> Aflojar los tornillos de seguridad del soporte estructural del techo con el destornillador adecuado.<br>
+                   <strong>1.3.</strong> Retirar el equipo firmemente con ambas manos y colocarlo sobre la mesa de trabajo antiestática.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div id="modal-paso2" class="contenedor-modal">
+        <a href="#infografia-mantenimiento" class="capa-cierre-modal"></a>
+        <div class="ventana-modal-blanca">
+            <a href="#infografia-mantenimiento" class="boton-cerrar-x">✕</a>
+            <h2>2. EXTRACCIÓN DEL FILTRO DE AIRE</h2>
+            <div class="modal-galeria">
+                <img src="extraccion_filtro.png" alt="Filtro" class="img-principal">
+                <img src="brocha.png" alt="Herramienta" class="img-herramienta">
+            </div>
+            <div class="caja-texto-gris">
+                <p><strong>2.1.</strong> Ubicar la compuerta lateral o inferior encargada de la retención de partículas.<br>
+                   <strong>2.2.</strong> Presionar las pestañas plásticas de sujeción para liberar la rejilla protectora.<br>
+                   <strong>2.3.</strong> Extraer el filtro de esponja/malla con cuidado para evitar que el polvo acumulado caiga sobre los lentes.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div id="modal-paso3" class="contenedor-modal">
+        <a href="#infografia-mantenimiento" class="capa-cierre-modal"></a>
+        <div class="ventana-modal-blanca">
+            <a href="#infografia-mantenimiento" class="boton-cerrar-x">✕</a>
+            <h2>3. APERTURA DEL CHASIS</h2>
+            <div class="modal-galeria">
+                <img src="chasis.png" alt="Chasis" class="img-principal">
+                <img src="destornillador.jpg" alt="Herramienta" class="img-herramienta">
+            </div>
+            <div class="caja-texto-gris">
+                <p><strong>3.1.</strong> Voltear el proyector y remover sistemáticamente toda la tornillería externa de la carcasa.<br>
+                   <strong>3.2.</strong> Separar las tapas del chasis ejercerciendo una presión leve en los bordes de acople.<br>
+                   <strong>3.3.</strong> Desconectar el cable plano (Flex) que vincula la botonera superior con la placa lógica principal.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div id="modal-paso4" class="contenedor-modal">
+        <a href="#infografia-mantenimiento" class="capa-cierre-modal"></a>
+        <div class="ventana-modal-blanca">
+            <a href="#infografia-mantenimiento" class="boton-cerrar-x">✕</a>
+            <h2>4. REVISIÓN DEL MÓDULO DE ILUMINACIÓN</h2>
+            <div class="modal-galeria">
+                <img src="lampara.png" alt="Lámpara" class="img-principal">
+                <img src="brocha.png" alt="Herramienta" class="img-herramienta">
+            </div>
+            <div class="caja-texto-gris">
+                <p><strong>4.1.</strong> Retirar los tornillos imperdibles que fijan la cubierta del bloque de iluminación.<br>
+                   <strong>4.2.</strong> Extraer el módulo de la lámpara tirando del sujetador metálico incorporado.<br>
+                   <strong>4.3.</strong> Inspeccionar visualmente el cristal de cuarzo buscando opacidad, fisuras o restos de filamento roto.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5 -->
+    <div id="modal-paso5" class="contenedor-modal">
+        <a href="#infografia-mantenimiento" class="capa-cierre-modal"></a>
+        <div class="ventana-modal-blanca">
+            <a href="#infografia-mantenimiento" class="boton-cerrar-x">✕</a>
+            <h2>5. LIMPIEZA CON SOPLADORA/BROCHA</h2>
+            <div class="modal-galeria">
+                <img src="sopladora.png" alt="Sopladora" class="img-principal">
+                <img src="brocha.png" alt="Herramienta" class="img-herramienta">
+            </div>
+            <div class="caja-texto-gris">
+                <p><strong>5.1.</strong> Bloquear mecánicamente las aspas de los ventiladores para evitar que giren por el aire y generen corriente inversa.<br>
+                   <strong>5.2.</strong> Aplicar ráfagas intermitentes con la sopladora sobre la placa y las salidas térmicas.<br>
+                   <strong>5.3.</strong> Remover con la brocha antiestática el polvo rebelde adherido a las esquinas internas del chasis.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6 -->
+    <div id="modal-paso6" class="contenedor-modal">
+        <a href="#infografia-mantenimiento" class="capa-cierre-modal"></a>
+        <div class="ventana-modal-blanca">
+            <a href="#infografia-mantenimiento" class="boton-cerrar-x">✕</a>
+            <h2>6. LIMPIEZA EXTERIOR</h2>
+            <div class="modal-galeria">
+                <img src="Captura de pantalla 2026-05-08 233824.png" alt="Limpieza Exterior" class="img-principal">
+                <img src="alcohol.jpg" alt="Herramienta" class="img-herramienta">
+            </div>
+            <div class="caja-texto-gris">
+                <p><strong>6.1.</strong> Ensamblar nuevamente el chasis superior asegurando que encajen todos los clips de presión.<br>
+                   <strong>6.2.</strong> Ajustar firmemente cada uno de los tornillos retirados originalmente en sus posiciones correctas.<br>
+                   <strong>6.3.</strong> Humedecer un paño de microfibra con alcohol isopropílico para limpiar impurezas externas de la carcasa plástica.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 7 -->
+    <div id="modal-paso7" class="contenedor-modal">
+        <a href="#infografia-mantenimiento" class="capa-cierre-modal"></a>
+        <div class="ventana-modal-blanca">
+            <a href="#infografia-mantenimiento" class="boton-cerrar-x">✕</a>
+            <h2>7. COMPROBACION DE PROYECCION</h2>
+            <div class="modal-galeria">
+                <img src="prueba proyeccion.jpg" alt="Prueba Final" class="img-principal">
+                <img src="error_pixeles.webp" alt="Herramienta" class="img-herramienta">
+            </div>
+            <div class="caja-texto-gris">
+                <p><strong>7.1.</strong> Preparar el proyector para realizar pruebas de proyeccion.<br>
+                   <strong>7.2.</strong> Conectar las líneas de energía, encender el dispositivo y esperar el ciclo de arranque inicial.<br>
+                   <strong>7.3.</strong> Proyectar una señal limpia para calibrar la alineación, el enfoque óptico y confirmar la correcta ventilación silenciosa.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

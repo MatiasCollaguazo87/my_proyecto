@@ -1,0 +1,233 @@
+/* ============================================================
+   ESTILO GLOBAL Y REGLAS MAESTRAS (MOSAICO EN BLANCO Y NEGRO)
+   ============================================================ */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* SISTEMA INTERCALADO DE FONDOS (Original / Oscuro / Original / Oscuro) */
+.bloque-musgo-original {
+    background-color: #6d8e7f; /* Color musgo base original */
+    padding: 85px 20px;
+}
+
+.bloque-musgo-oscuro {
+    background-color: #4b6659; /* Un tono más abajo: excelente diferenciación y profundidad */
+    padding: 85px 20px;
+}
+
+/* Cabeceras de Títulos de Bloque */
+.titulo-manual-superior, .titulo-seccion-bloque {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-manual-superior h2, .titulo-seccion-bloque h2 {
+    color: #ffffff;
+    font-size: 2.3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+/* ============================================================
+   SECCIÓN 1: SECCIÓN DE CONCEPTO MAXIMIZADA (LETRA Y CUADROS MÁS GRANDES)
+   ============================================================ */
+.mosaico-concepto-max {
+    display: grid;
+    grid-template-columns: 1.5fr 0.9fr; /* Espaciado asimétrico */
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Variante de tarjeta más grande para el bloque superior */
+.tarjeta-blanca-max {
+    background: #ffffff;
+    border-radius: 4px;
+    padding: 45px; /* Más espacio interno */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tarjeta-blanca-max h2 {
+    font-size: 1.8rem; /* Título de la definición más grande */
+    font-weight: 800;
+    color: #000000;
+    margin-top: 0;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #000000; /* Línea inferior más imponente */
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tarjeta-blanca-max p {
+    color: #111111;
+    font-size: 1.25rem; /* Texto de definición más grande y legible */
+    line-height: 1.7;
+    margin: 0;
+}
+
+.imagen-concepto {
+    align-items: center;
+    background: #ffffff;
+}
+
+.imagen-concepto img {
+    width: 100%;
+    max-width: 310px; /* Incremento leve del tamaño de la imagen */
+    height: auto;
+    object-fit: contain;
+}
+
+/* ============================================================
+   TARJETA BLANCA ESTÁNDAR (Para las secciones 2, 3 y 4)
+   ============================================================ */
+.tarjeta-blanca {
+    background: #ffffff;
+    border-radius: 4px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-blanca h2 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #000000;
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #000000;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tarjeta-blanca p {
+    color: #333333;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* SECCIÓN 2: ARQUITECTURA DE HARDWARE (REJILLA 2X2) */
+.mosaico-hardware {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.componente-contenido {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.componente-contenido p {
+    flex: 1;
+}
+
+.componente-contenido img {
+    width: 105px;
+    height: 105px;
+    object-fit: contain;
+    border: 1px solid #eeeeee;
+    padding: 5px;
+    border-radius: 4px;
+    background: #fafafa;
+}
+
+/* SECCIONES 3 Y 4: REJILLAS DE 3 COLUMNAS (PUERTOS Y MODELOS) */
+.mosaico-puertos, .mosaico-modelos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.puerto-card, .modelo-card {
+    text-align: center;
+    align-items: center;
+}
+
+.puerto-card img, .modelo-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    background: #fafafa;
+    border: 1px solid #eeeeee;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.puerto-card p, .modelo-card p {
+    text-align: left;
+}
+
+/* ============================================================
+   RESPONSIVIDAD Y ADAPTACIÓN
+   ============================================================ */
+@media (max-width: 950px) {
+    .mosaico-hardware, .mosaico-puertos, .mosaico-modelos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .mosaico-concepto-max {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .mosaico-hardware, .mosaico-puertos, .mosaico-modelos {
+        grid-template-columns: 1fr;
+    }
+    
+    .componente-contenido {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    
+    .tarjeta-blanca-max {
+        padding: 30px;
+    }
+}
+
+/* ============================================================
+   CAJA DE TEXTO GRIS INTERNA (Idéntica a la de la captura)
+   ============================================================ */
+.caja-texto-gris {
+    background-color: #f2f2f2; /* Fondo gris claro y opaco */
+    border: 1px solid #e0e0e0;    /* Borde sutil que delimita la caja */
+    border-radius: 6px;           /* Esquinas suavizadas según la imagen */
+    padding: 18px 20px;           /* Margen interno para que respire el texto */
+    margin-top: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Modificación para que herede bien el tamaño grande de la primera sección */
+.tarjeta-blanca-max .caja-texto-gris p {
+    font-size: 1.25rem;
+    color: #111111;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.tarjeta-blanca .caja-texto-gris p {
+    font-size: 1.05rem;
+    color: #333333;
+    line-height: 1.6;
+    margin: 0;
+}

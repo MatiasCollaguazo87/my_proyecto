@@ -1,0 +1,127 @@
+/* ============================================================
+   CONFIGURACIÓN DE FONDO (AZUL BRUMA / OSCURO)
+   ============================================================ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Un azul más profundo y elegante */
+    background-color: #334e68; 
+    color: #f0f4f8; 
+}
+
+/* ============================================================
+   CONTENEDOR PRINCIPAL
+   ============================================================ */
+.contenedor-experiencia {
+    display: flex;
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 20px;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+/* TÍTULO LATERAL IZQUIERDO */
+.titulo-lateral {
+    flex: 0 0 220px;
+    text-align: left;
+}
+
+.titulo-lateral h2 {
+    font-size: 3.5rem;
+    /* Color celeste brillante para contrastar con el fondo oscuro */
+    color: #90caf9; 
+    font-weight: 900;
+    line-height: 0.9;
+    text-transform: uppercase;
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+/* ============================================================
+   TARJETA DE BIOGRAFÍA (CENTRAL)
+   ============================================================ */
+.bio-card {
+    flex: 1;
+    background: #ffffff;
+    padding: 60px;
+    border-radius: 2px; /* Estilo técnico minimalista */
+    /* Sombra sólida más marcada por el fondo oscuro */
+    box-shadow: 20px 20px 0px rgba(0, 0, 0, 0.3); 
+    border: 1px solid #455a64;
+    color: #263238; /* Texto interno oscuro para leer bien sobre blanco */
+}
+
+.bio-header h1 {
+    font-size: 2.8rem;
+    color: #102a43; /* Azul muy oscuro casi negro */
+    margin: 0 0 10px 0;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+/* LA LÍNEA DECORATIVA TÉCNICA */
+.linea-decorativa {
+    height: 8px;
+    width: 120px;
+    background-color: #102a43; 
+    margin-bottom: 40px;
+}
+
+/* CONTENIDO DE TEXTO */
+.bio-contenido p {
+    font-size: 1.15rem;
+    line-height: 1.9;
+    color: #334e68;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+/* FOOTER DE LA TARJETA */
+.bio-footer {
+    margin-top: 50px;
+    padding-top: 25px;
+    border-top: 2px solid #f0f4f8;
+}
+
+.sello-tecnico span {
+    display: block;
+    font-weight: 800;
+    color: #243b53;
+    text-transform: uppercase;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+.sello-tecnico small {
+    color: #627d98;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* ============================================================
+   EFECTO INTERACTIVO
+   ============================================================ */
+.bio-card:hover {
+    transform: translate(-5px, -5px);
+    transition: 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    box-shadow: 30px 30px 0px rgba(0, 0, 0, 0.4);
+}
+
+/* RESPONSIVIDAD */
+@media (max-width: 900px) {
+    .contenedor-experiencia {
+        flex-direction: column;
+        margin: 40px 20px;
+        gap: 30px;
+    }
+    
+    .titulo-lateral h2 {
+        font-size: 2.5rem;
+    }
+
+    .bio-card {
+        padding: 40px 25px;
+    }
+}
